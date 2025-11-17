@@ -5,13 +5,13 @@ import "../css/Contact.css";
 
 export const Contact = () => {
   return (
-    <div
+    <div className= "ContactContainer"
     ><p><strong> Para contactar por aquí</strong></p>
     <FaRegArrowAltCircleDown size="200px" className="arrow"/>
       <div className="contactIcons">
         <a href="https://github.com/SH-ur" target="_blank" rel="noreferrer" >
           {" "}
-          <AiFillGithub size="230px" color="yellow" className="GithubIcon"/>{" "}
+          <AiFillGithub size="100px" color="yellow" className="GithubIcon"/>{" "}
         </a>
         <a
           href="https://www.linkedin.com/in/santiago-soto-43ab99260/"
@@ -19,7 +19,7 @@ export const Contact = () => {
           rel="noreferrer"
         >
           {" "}
-          <AiFillLinkedin size="230px" color="blue" />
+          <AiFillLinkedin  color="blue" className="GithubIcon" />
         </a>
       </div>
     </div>

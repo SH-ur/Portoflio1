@@ -21,7 +21,7 @@ const location = useLocation();
     
         <Routes>
           <Route path="/home" element={<Home />} />
-          <Route path="/proyects" element={<Proyects />} />
+          <Route path="/projects" element={<Proyects />} />
           <Route path="/Contact" element={<Contact />} />
         </Routes>
       </div>

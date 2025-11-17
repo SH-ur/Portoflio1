@@ -10,8 +10,13 @@
     
 }
 
-.contactIcons .GithubIcon{
-    outline: green dotted 3px;
+AiFillGithub{
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    border: solid white 2px;
+}
+AiFillLinkedin{
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    border: solid white 2px;
 }
 .arrow{
     color: red;
@@ -25,4 +30,9 @@ p{
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-size: 25px;
 
+}
+
+.ContactContainer {
+    align-content: center;
+    justify-content: center;
 }
